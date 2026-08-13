@@ -1,0 +1,547 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background: #f5f7ff;
+
+    color: #222;
+
+    transition: 0.3s;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #4f46e5,
+            #7c3aed,
+            #9333ea
+        );
+}
+
+header h1 {
+
+    margin: 0;
+
+    font-size: 36px;
+}
+
+header p {
+
+    font-size: 16px;
+
+    margin-top: 10px;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 16px 40px;
+
+    background: white;
+
+    box-shadow:
+        0 3px 15px
+        rgba(0, 0, 0, 0.1);
+}
+
+
+/* LOGO */
+
+.logo {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    color: #4f46e5;
+}
+
+
+/* NAV LINKS */
+
+.nav-links {
+
+    display: flex;
+
+    gap: 25px;
+}
+
+.nav-links a {
+
+    text-decoration: none;
+
+    color: #333;
+
+    font-weight: bold;
+
+    padding: 8px 12px;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+
+    color: white;
+
+    background: #6366f1;
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+
+    width: 90%;
+
+    max-width: 1000px;
+
+    margin: 30px auto;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+
+    color: #4f46e5;
+
+    margin-top: 0;
+}
+
+
+/* =========================
+   TODAY
+========================= */
+
+#today {
+
+    text-align: center;
+}
+
+#todayDate {
+
+    color: #6366f1;
+
+    font-size: 22px;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.input-box {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin: 20px 0;
+}
+
+.input-box input {
+
+    width: 65%;
+
+    padding: 13px;
+
+    border: 2px solid #ddd;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+.input-box input:focus {
+
+    border-color: #6366f1;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+
+    border: none;
+
+    padding: 12px 18px;
+
+    border-radius: 8px;
+
+    color: white;
+
+    background: #6366f1;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    background: #4f46e5;
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* =========================
+   TASK LIST
+========================= */
+
+#todayTaskList,
+#taskList {
+
+    padding: 0;
+
+    list-style: none;
+}
+
+#todayTaskList li,
+#taskList li {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 15px;
+
+    margin: 10px 0;
+
+    background: #eef2ff;
+
+    border-radius: 10px;
+
+    border-left: 5px solid #6366f1;
+}
+
+.delete {
+
+    background: #ef4444;
+
+    padding: 8px 12px;
+}
+
+.delete:hover {
+
+    background: #dc2626;
+}
+
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.cards {
+
+    display: flex;
+
+    gap: 20px;
+}
+
+.card {
+
+    flex: 1;
+
+    text-align: center;
+
+    padding: 25px;
+
+    background: #eef2ff;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+
+    transform:
+        translateY(-5px);
+}
+
+.card h3 {
+
+    font-size: 32px;
+
+    color: #4f46e5;
+
+    margin: 5px;
+}
+
+
+/* =========================
+   GOALS
+========================= */
+
+.goal {
+
+    padding: 20px;
+
+    margin: 15px 0;
+
+    background: #f5f3ff;
+
+    border-radius: 10px;
+
+    border-left: 5px solid #8b5cf6;
+}
+
+.goal h3 {
+
+    color: #4f46e5;
+}
+
+progress {
+
+    width: 100%;
+
+    height: 18px;
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+.projects {
+
+    display: flex;
+
+    gap: 20px;
+}
+
+.project {
+
+    flex: 1;
+
+    padding: 20px;
+
+    background: #eef2ff;
+
+    border-radius: 12px;
+
+    border-left: 5px solid #6366f1;
+}
+
+.project h3 {
+
+    color: #4f46e5;
+}
+
+
+/* =========================
+   DARK MODE BUTTON
+========================= */
+
+.theme-button {
+
+    display: block;
+
+    margin: 30px auto;
+
+    padding: 14px 25px;
+}
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark {
+
+    background: #111827;
+
+    color: white;
+}
+
+body.dark .navbar {
+
+    background: #1f2937;
+}
+
+body.dark .nav-links a {
+
+    color: #ddd;
+}
+
+body.dark .nav-links a:hover {
+
+    color: white;
+
+    background: #6366f1;
+}
+
+body.dark section {
+
+    background: #1f2937;
+}
+
+body.dark #todayDate {
+
+    color: #c4b5fd;
+}
+
+body.dark .input-box input {
+
+    background: #374151;
+
+    color: white;
+
+    border-color: #4b5563;
+}
+
+body.dark #todayTaskList li,
+body.dark #taskList li {
+
+    background: #374151;
+}
+
+body.dark .card {
+
+    background: #374151;
+}
+
+body.dark .goal {
+
+    background: #374151;
+}
+
+body.dark .project {
+
+    background: #374151;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    color: #777;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 15px;
+    }
+
+    .nav-links {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 8px;
+    }
+
+    .input-box {
+
+        flex-direction: column;
+    }
+
+    .input-box input {
+
+        width: 100%;
+    }
+
+    .input-box button {
+
+        width: 100%;
+    }
+
+    .cards {
+
+        flex-direction: column;
+    }
+
+    .projects {
+
+        flex-direction: column;
+    }
+
+}
